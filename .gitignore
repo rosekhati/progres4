@@ -29,9 +29,3 @@ db.sqlite3
 
 # Docker
 *.pid
-
-# Postman
-postman_collection.json
-
-# screenshots
-screnshot/
