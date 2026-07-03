@@ -108,6 +108,11 @@ AUTH_PASSWORD_VALIDATORS = [
 
 AUTH_USER_MODEL = 'users.User'
 
+JWT_SECRET_KEY = SECRET_KEY
+JWT_ALGORITHM = 'HS256'
+JWT_ACCESS_TOKEN_EXPIRES_MINUTES = 15
+JWT_REFRESH_TOKEN_EXPIRES_DAYS = 7
+
 
 # Internationalization
 # https://docs.djangoproject.com/en/6.0/topics/i18n/

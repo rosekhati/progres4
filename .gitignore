@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environment
+venv/
+
+# Byte-compiled / optimized / DLL files
+*.pyc
+*.pyo
+
+# Django
+*.log
+*.pot
+*.pyc
+local_settings.py
+db.sqlite3
+
+# Env files
+.env
+.env.*
+
+# VSCode
+.vscode/
+
+# Mac
+.DS_Store
+
+# Docker
+*.pid
+
+# Postman
+postman_collection.json
+
+# screenshots
+screnshot/
